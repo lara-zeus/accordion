@@ -1,33 +1,76 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-accordion.webp?v=1" /></a>
+  <a href="https://larazeus.com/accordion">
+    <img src="https://larazeus.com/images/lara-zeus-accordion.webp?v=1" alt="Lara Zeus Accordion" />
+  </a>
 </p>
 
-<h4 align="center">Group forms component in an Accordion layout.</h4>
+<h3 align="center">Group forms, infolists, and Blade components in an Accordion layout.</h3>
+
+<p align="center">
+  <a href="https://demo.larazeus.com">Live Demo</a>
+  ·
+  <a href="https://larazeus.com/docs/accordion">Documentation</a>
+  ·
+  <a href="https://discord.com/channels/883083792112300104/1282751058015420528/1282751058015420528">Discord</a>
+  ·
+  <a href="https://github.com/lara-zeus/accordion/issues">Report Issue</a>
+</p>
 
 <p align="center">
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/lara-zeus/core.svg?color=yellow&style=flat-square&label=Zeus-Core&logo=data:image/png;base64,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)](https://packagist.org/packages/lara-zeus/core)
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/lara-zeus/accordion.svg?style=flat-square)](https://packagist.org/packages/lara-zeus/accordion)
-[![Code Style](https://img.shields.io/github/actions/workflow/status/lara-zeus/accordion/fix-php-code-style-issues.yml?label=code-style&flat-square)](https://github.com/lara-zeus/accordion/actions?query=workflow%3Afix-php-code-style-issues+branch%3A2.x)
+[![Code Style](https://img.shields.io/github/actions/workflow/status/lara-zeus/accordion/fix-php-code-style-issues.yml?label=code-style&style=flat-square&branch=3.x)](https://github.com/lara-zeus/accordion/actions?query=workflow%3Afix-php-code-style-issues+branch%3A3.x)
 [![Total Downloads](https://img.shields.io/packagist/dt/lara-zeus/accordion.svg?style=flat-square)](https://packagist.org/packages/lara-zeus/accordion)
-[![Total Downloads](https://img.shields.io/github/stars/lara-zeus/accordion?style=flat-square)](https://github.com/lara-zeus/accordion)
+[![Total Stars](https://img.shields.io/github/stars/lara-zeus/accordion?style=flat-square)](https://github.com/lara-zeus/accordion)
+[![Plumb score](https://plumbphp.dev/badges/lara-zeus/accordion/composite.svg)](https://plumbphp.dev/lara-zeus/accordion)
 
 </p>
 
-## Versions
+<p align="center">
+  <em>If you find Accordion useful, please consider giving it a star ⭐</em>
+</p>
 
-| Plugin Version | Filament Version |
-| --- |------------------|
-| `v1.x` | `v3.x`           |
-| `v2.x` | `v4.x`           |
-| `v3.x` | `v5.x`           |
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Support Filament](#support-filament)
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Compatibility & Requirements](#compatibility--requirements)
+- [Quick Start](#quick-start)
+- [Testing & Quality Checks](#testing--quality-checks)
+- [Support & Community](#support--community)
+- [Contributing & Security](#contributing--security)
+- [Credits & License](#credits--license)
+
+---
+
+## Overview
+
+**Lara Zeus Accordion** is built on the [TALL stack](https://tallstack.dev/) and [Filament](https://filamentphp.com). It provides a native Filament Accordion layout component for Forms, Infolists, and Blade views so you can organize complex schemas into clean collapsible sections.
+
+---
+
+## Support Filament
+
+<a href="https://github.com/sponsors/danharrin">
+  <img alt="Sponsor Filament" src="https://larazeus.com/images/filament-sponsor-banner.webp" />
+</a>
+
+---
 
 ## Features
-- 🔥 same look and feel as filament components
-- 🔥 can be used as connected accordion, or isolated
-- 🔥 set the active accordion
-- 🔥 set icon per accordion
-- 🔥 Infolists entry
-- 🔥 Blade Component
+
+- **Native Filament Look & Feel** — Matches Filament's styling, dark mode, and spacing out of the box.
+- **Connected or Isolated Mode** — Use accordions as a connected group or enable `->isolated()` so multiple sections can stay open independently.
+- **Active Accordion Control** — Set the default active accordion index with `->activeAccordion(...)`.
+- **Icons & Badges** — Attach custom icons, badges, and badge colors per accordion item.
+- **Forms, Infolists & Blade** — Works across Filament Forms (`LaraZeus\Accordion\Forms\Accordions`), Infolists (`LaraZeus\Accordion\Infolists\Accordions`), and standalone Blade components.
+
+---
 
 ## Screenshots
 
@@ -35,37 +78,102 @@
 
 ![](https://larazeus.com/images/screenshots/accordion/accordion-1.webp)
 
-## Demo
+---
 
-> Visit our demo site: https://demo.larazeus.com/admin/components-demo/accordion
+## Compatibility & Requirements
 
-## Full Documentation
+| Accordion Version | Filament Version |
+| :--- | :--- |
+| `v3.x` | `v5.x` |
+| `v2.x` | `v4.x` |
+| `v1.x` | `v3.x` |
 
-> Visit our website to get the complete documentation: https://larazeus.com/docs/accordion
+- **PHP**: `^8.1`
 
-## Changelog
+---
 
-Please see [CHANGELOG](CHANGELOG.md) for more information on recent changes.
+## Quick Start
 
-## Support
-available support channels:
+> [!TIP]
+> Want a pre-configured starter project? Check out the [Zeus Starter Kit](https://github.com/lara-zeus/zeus).
 
-* Open an issue on [GitHub](https://github.com/lara-zeus/accordion/issues)
-* Join our channel on [discord channel](https://discord.com/channels/883083792112300104/1282751058015420528/1282751058015420528)
+### 1. Install via Composer
 
-## Contributing
+```bash
+composer require lara-zeus/accordion
+```
 
-Please see [CONTRIBUTING](CONTRIBUTING.md) for details.
+### 2. Include Package Views in Your Theme (Optional)
 
-## Security
+If you use a custom Filament theme, add the package views path to your Tailwind CSS `content` configuration:
 
-If you find any security-related issues, please email info@larazeus.com instead of using the issue tracker.
+```js
+'./vendor/lara-zeus/accordion/resources/views/**/*.blade.php',
+```
 
-## Credits
+### 3. Use in Forms or Infolists
 
--   [Lara Zeus](https://github.com/atmonshi)
--   [All Contributors](../../contributors)
+```php
+use Filament\Forms\Components\TextInput;
+use LaraZeus\Accordion\Forms\Accordion;
+use LaraZeus\Accordion\Forms\Accordions;
 
-## License
+Accordions::make('Options')
+    ->activeAccordion(2)
+    ->isolated()
+    ->accordions([
+        Accordion::make('main-data')
+            ->columns()
+            ->label('User Details')
+            ->icon('tabler-message-chatbot-filled')
+            ->badge('New Badge')
+            ->badgeColor('info')
+            ->schema([
+                TextInput::make('name')->required(),
+                TextInput::make('email')->required(),
+            ]),
+    ]);
+```
 
-The MIT License (MIT). Please have a look at [License File](LICENSE.md) for more information.
+For Infolists (`LaraZeus\Accordion\Infolists\Accordions`) and Blade component usage, see the **[Full Documentation](https://larazeus.com/docs/accordion)**.
+
+---
+
+## Testing & Quality Checks
+
+To run static analysis and code-style checks locally:
+
+```bash
+# Run PHPStan / Larastan static analysis
+composer analyse
+
+# Check & format code style with Laravel Pint
+composer format
+```
+
+---
+
+## Support & Community
+
+- **Documentation**: [larazeus.com/docs/accordion](https://larazeus.com/docs/accordion)
+- **Live Demo**: [demo.larazeus.com](https://demo.larazeus.com)
+- **Discord**: [Join our Discord channel](https://discord.com/channels/883083792112300104/1282751058015420528/1282751058015420528)
+- **GitHub Issues**: [Open an issue](https://github.com/lara-zeus/accordion/issues)
+- **Contact**: [larazeus.com/contact-us](https://larazeus.com/contact-us)
+
+---
+
+## Contributing & Security
+
+- **Changelog**: See [CHANGELOG.md](CHANGELOG.md) for recent releases and changes.
+- **Contributing**: See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on submitting pull requests.
+- **Security**: If you discover a security vulnerability, please email `info@larazeus.com` instead of using the public issue tracker.
+
+---
+
+## Credits & License
+
+- [Lara Zeus](https://github.com/atmonshi)
+- [All Contributors](../../contributors)
+
+Licensed under the **MIT License**. See [LICENSE.md](LICENSE.md) for details.
